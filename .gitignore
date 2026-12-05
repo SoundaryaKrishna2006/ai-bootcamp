@@ -1,0 +1,17 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets (API keys)
+.env
+
+# Large datasets and trained model artifacts
+data/
+*.csv
+*.pt
+*.pth
